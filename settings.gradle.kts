@@ -31,7 +31,7 @@ dependencyResolutionManagement {
             version("publishdata", "2.3.0")
             version("shadow", "9.6.1")
 
-            version("bom", "1.8.10")
+            version("bom", "1.8.11")
             version("aonyx", "0.8.10")
 
             library("mycelium.bom", "net.onelitefeather", "mycelium-bom").versionRef("bom")
